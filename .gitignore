@@ -1,0 +1,5 @@
+kb/
+.env
+.venv/
+.DS_Store
+.kb_embeddings.json
